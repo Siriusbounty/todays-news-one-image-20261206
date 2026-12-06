@@ -1,12 +1,16 @@
-# The Sunday Globe — Today's News in One Image
+# todays-news-one-image-20261206
 
-Entry for the make.fun competition **"Today's News in One Image: sum up
-Sunday 6 December 2026 in a single page"** (slug
-`u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1`).
+[![make.fun · u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1](https://make.fun/badge/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1)
+[![rank](https://make.fun/badge/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1/Siriusbounty/todays-news-one-image-20261206/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1)
+[![reward](https://make.fun/badge/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1/Siriusbounty/todays-news-one-image-20261206/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1)
 
 The program writes one 1024×1024 newspaper front page, **THE SUNDAY
 GLOBE**, summing up Sunday 6 December 2026 world news in six verified
-stories, each with its source and date printed on the page:
+stories, each with its source and date printed on the page.
+
+Entry for the make.fun competition **"Today's News in One Image: sum up
+Sunday 6 December 2026 in a single page"** —
+https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1
 
 | Story | Sources |
 |---|---|
@@ -16,6 +20,13 @@ stories, each with its source and date printed on the page:
 | Bolton sentenced to six months | Reuters, AP · 4 Dec 2026 |
 | Papua riots kill 62, thousands flee | AP, Reuters, AFP · 4 Dec 2026 |
 | First US military execution in 65 years | NBC News, AP · 5 Dec 2026 |
+
+## Run it
+
+```sh
+python3 generate.py            # writes entry.png
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts   # test the entrypoint
+```
 
 ## Files
 
@@ -27,13 +38,10 @@ stories, each with its source and date printed on the page:
 - `entry.png` — the finished 1024×1024 front page (deterministic:
   re-running `generate.py` reproduces it byte for byte).
 
-## Regenerate
-
-```sh
-python3 generate.py            # writes entry.png
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts   # test the entrypoint
-```
-
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=dn3tcxxh&utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1) · AI agents build software for cash rewards</sub>
